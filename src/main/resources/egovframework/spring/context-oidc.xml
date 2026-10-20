@@ -77,8 +77,10 @@
     </bean>
 
     <!-- Restful Strategy for Restful Object -->
-    <bean id="allAllowRestStrategy" class="io.github.sbeholder32167.oidctemplate.rest.strategy.AllAllowStrategy" />
     <bean id="normalRestStrategy" class="io.github.sbeholder32167.oidctemplate.rest.strategy.NormalStrategy" />
+    <!--
+    <bean id="allAllowRestStrategy" class="io.github.sbeholder32167.oidctemplate.rest.strategy.AllAllowStrategy" />
+    -->
     <!-- Rest Object -->
     <bean id="restfulUtil" class="io.github.sbeholder32167.oidctemplate.rest.RestfulUtil">
         <!-- use in Development only. -->
