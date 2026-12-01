@@ -12,7 +12,7 @@
  */
 package egovframework.rte.tex.adapter;
 
-import io.github.sbeholder32167.oidctemplate.adapter.ClientLegacySessionAdapter;
+import io.github.sbeholder32167.oidctemplate.client.adapter.ClientLegacySessionAdapter;
 import io.github.sbeholder32167.oidctemplate.client.security.OIDCContextUtil;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;

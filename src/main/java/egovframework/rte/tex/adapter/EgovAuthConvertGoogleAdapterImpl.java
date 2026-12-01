@@ -17,7 +17,7 @@ import egovframework.rte.fdl.security.userdetails.EgovUserDetails;
 import egovframework.rte.psl.dataaccess.util.EgovMap;
 import egovframework.rte.tex.mbr.service.EgovMemberService;
 import egovframework.rte.tex.mbr.service.MemberVO;
-import io.github.sbeholder32167.oidctemplate.adapter.ClientAuthConvertAdapter;
+import io.github.sbeholder32167.oidctemplate.client.adapter.ClientAuthConvertAdapter;
 import io.github.sbeholder32167.oidctemplate.client.OIDCTokenTransferObject;
 import io.github.sbeholder32167.oidctemplate.client.exception.TokenConvertException;
 import io.github.sbeholder32167.oidctemplate.util.OIDCUtil;

@@ -12,7 +12,7 @@
  */
 package egovframework.rte.tex.adapter;
 
-import io.github.sbeholder32167.oidctemplate.adapter.ClientOIDCExceptionAdapter;
+import io.github.sbeholder32167.oidctemplate.client.adapter.ClientOIDCExceptionAdapter;
 import io.github.sbeholder32167.oidctemplate.client.exception.AuthenticationCodeFlowException;
 import io.github.sbeholder32167.oidctemplate.client.exception.OIDCException;
 import org.slf4j.Logger;

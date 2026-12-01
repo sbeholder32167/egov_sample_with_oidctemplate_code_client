@@ -208,8 +208,9 @@ public class RSAJWKSVerifier {
     private static PublicKey getPublicKeyFromX5c(final String x5cStr) throws JWKSException{
         try {
             CertificateFactory certFactory = CertificateFactory.getInstance("X.509");
+            //-- After JDK 1.7
             //byte[] decodedCerts = Base64.getDecoder().decode(x5cStr);
-            //-- Under JDK 1.8
+            //-- Before JDK 1.8
             byte[] decodedCerts = Base64Utils.decodeFromString(x5cStr);
             X509Certificate certificate = (X509Certificate) certFactory.generateCertificate(new ByteArrayInputStream(decodedCerts));
             return certificate.getPublicKey();
@@ -219,9 +220,10 @@ public class RSAJWKSVerifier {
     }
     private static PublicKey getPublicKeyFromJwk(final String nStr, final String eStr) throws JWKSException{
         //-- decode Base64URL.
+        //-- After JDK 1.7
         //byte[] nBytes = Base64.getUrlDecoder().decode(nStr);
         //byte[] eBytes = Base64.getUrlDecoder().decode(eStr);
-        //-- Under JDK 1.8
+        //-- Before JDK 1.8
         byte[] nBytes = Base64Utils.decodeFromUrlSafeString(nStr);
         byte[] eBytes = Base64Utils.decodeFromUrlSafeString(eStr);
 
