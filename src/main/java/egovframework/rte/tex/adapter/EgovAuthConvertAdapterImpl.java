@@ -18,7 +18,7 @@ import egovframework.rte.psl.dataaccess.util.EgovMap;
 import egovframework.rte.tex.mbr.service.EgovMemberService;
 import egovframework.rte.tex.mbr.service.MemberVO;
 import io.github.sbeholder32167.oidctemplate.client.adapter.ClientAuthConvertAdapter;
-import io.github.sbeholder32167.oidctemplate.client.config.OIDCConfig;
+import io.github.sbeholder32167.oidctemplate.client.config.provider.OIDCProviderConfig;
 import io.github.sbeholder32167.oidctemplate.client.OIDCTokenTransferObject;
 import io.github.sbeholder32167.oidctemplate.client.exception.TokenConvertException;
 import io.github.sbeholder32167.oidctemplate.util.KeycloakUtil;
@@ -49,7 +49,7 @@ public class EgovAuthConvertAdapterImpl implements ClientAuthConvertAdapter {
     private static final Logger LOGGER = LoggerFactory.getLogger(EgovAuthConvertAdapterImpl.class);
 
     @Autowired
-    private OIDCConfig oidcConfig;
+    private OIDCProviderConfig oidcConfig;
 
     @Autowired
     private RoleHierarchy roleHierarchy;

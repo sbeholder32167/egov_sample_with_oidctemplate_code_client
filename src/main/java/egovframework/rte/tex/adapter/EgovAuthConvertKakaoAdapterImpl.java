@@ -19,7 +19,7 @@ import egovframework.rte.tex.mbr.service.EgovMemberService;
 import egovframework.rte.tex.mbr.service.MemberVO;
 import io.github.sbeholder32167.oidctemplate.client.adapter.ClientAuthConvertAdapter;
 import io.github.sbeholder32167.oidctemplate.client.OIDCTokenTransferObject;
-import io.github.sbeholder32167.oidctemplate.client.config.OIDCConfig;
+import io.github.sbeholder32167.oidctemplate.client.config.provider.OIDCProviderConfig;
 import io.github.sbeholder32167.oidctemplate.client.exception.TokenConvertException;
 import io.github.sbeholder32167.oidctemplate.rest.RestfulUtil;
 import io.github.sbeholder32167.oidctemplate.util.OIDCUtil;
@@ -56,7 +56,7 @@ public class EgovAuthConvertKakaoAdapterImpl implements ClientAuthConvertAdapter
     private RestfulUtil restfulUtil;
 
     @Autowired
-    private OIDCConfig config;
+    private OIDCProviderConfig config;
 
     @Autowired
     private RoleHierarchy roleHierarchy;
