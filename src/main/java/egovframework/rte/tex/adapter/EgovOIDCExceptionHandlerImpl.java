@@ -14,7 +14,7 @@ package egovframework.rte.tex.adapter;
 
 import io.github.sbeholder32167.oidctemplate.client.adapter.ClientOIDCExceptionAdapter;
 import io.github.sbeholder32167.oidctemplate.client.exception.AuthenticationCodeFlowException;
-import io.github.sbeholder32167.oidctemplate.client.exception.OIDCException;
+import io.github.sbeholder32167.oidctemplate.core.exception.OIDCException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -27,8 +27,10 @@ import java.io.IOException;
  * OIDC 인증 도중 예외 발생 시 예외 처리 구현 클래스<br>
  * Example..<br>
  *
+ * 2026-12-26 v1.0.1 fixed import errors.
+ *
  * @author sbeholder6684
- * @version 1.0.0
+ * @version 1.0.1
  * @since 2026-07-03
  */
 //-- XML Bean으로 등록됨

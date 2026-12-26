@@ -21,8 +21,8 @@ import io.github.sbeholder32167.oidctemplate.client.adapter.ClientAuthConvertAda
 import io.github.sbeholder32167.oidctemplate.client.OIDCTokenTransferObject;
 import io.github.sbeholder32167.oidctemplate.client.config.provider.OIDCProviderConfig;
 import io.github.sbeholder32167.oidctemplate.client.exception.TokenConvertException;
-import io.github.sbeholder32167.oidctemplate.rest.RestfulUtil;
-import io.github.sbeholder32167.oidctemplate.util.OIDCUtil;
+import io.github.sbeholder32167.oidctemplate.core.rest.RestfulUtil;
+import io.github.sbeholder32167.oidctemplate.core.util.OIDCUtil;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -42,8 +42,11 @@ import java.util.*;
  * 생성하는 Legacy Session은 Legacy Client에서 사용되는 객체를 그대로 구현한다.<br/>
  * Naver developers에서의 email항목의 개인정보 요청이 필요.<br/>
  * Naver Provider Example Class.</p>
+ *
+ * 2026-12-26 v1.0.1 fixed import errors.
+ *
  * @author sbeholder6684
- * @version 1.0.0
+ * @version 1.0.1
  * @since 2026-10-15
  */
 //-- XML Bean 등록.

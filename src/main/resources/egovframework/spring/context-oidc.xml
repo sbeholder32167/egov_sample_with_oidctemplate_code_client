@@ -14,8 +14,9 @@
 <!--
    OIDC Template Code 설정 Sample XML (Spring Security 사용 시 적용 - Spring Security 설정은 분리됨)
 
-   v1.1.0 OIDC Session Filter has been added.  2026-12-12
-   v1.2.0 XML Setting improved. Java core config has been added.  2026-12-16
+   2026-12-12 v1.1.0 OIDC Session Filter has been added.
+   2026-12-16 v1.2.0 XML Setting improved. Java core config has been added.
+   2026-12-26 v1.2.1 Egov. framework specified settings have been removed.
 
    @author : sbeholder6684
    @version : v1.2.0
@@ -77,15 +78,4 @@
 
     <!-- load Core Configuration : with Spring security. -->
     <bean class="io.github.sbeholder32167.oidctemplate.client.security.OIDCCoreConfig" />
-
-    <!-- for Egov Security Tag -->
-    <bean id="oidcFilterInjector" class="io.github.sbeholder32167.oidctemplate.egov.OIDCFilterInjector">
-        <constructor-arg index="0" ref="oidcLoginFilter" />
-        <constructor-arg index="1" ref="oidcLogoutFilter" />
-        <constructor-arg index="2" ref="oidcSessionFilter" />
-    </bean>
-    <bean id="oidcProviderInjector" class="io.github.sbeholder32167.oidctemplate.egov.OIDCProviderInjector">
-        <constructor-arg index="0" ref="oidcAuthenticationProvider" />
-    </bean>
-
 </beans>

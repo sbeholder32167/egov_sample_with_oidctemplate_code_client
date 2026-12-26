@@ -13,7 +13,7 @@
 package egovframework.rte.tex.adapter;
 
 import io.github.sbeholder32167.oidctemplate.client.adapter.ClientLoginAdapter;
-import io.github.sbeholder32167.oidctemplate.client.exception.OIDCException;
+import io.github.sbeholder32167.oidctemplate.core.exception.OIDCException;
 import io.github.sbeholder32167.oidctemplate.client.tokens.OIDCTokens;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -28,8 +28,11 @@ import java.io.IOException;
  * <p>OIDC 연동을 위해 고객사에서 작성되어야 하는 비지니스 로직이 포함된 예제 클래스<br>
  * OIDCAuthSuccessHandler에서 호출 <br>
  * Example: 인증 후 사용자 정보 처리를 담당한다<br>비지니스 로직.<br></p>
+ *
+ * 2026-12-26 v1.0.1 fixed import errors.
+ *
  * @author sbeholder6684
- * @version 1.0.0
+ * @version 1.0.1
  * @since 2026-07-03
  */
 //-- XML Bean 등록

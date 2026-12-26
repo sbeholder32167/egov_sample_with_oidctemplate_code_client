@@ -20,7 +20,7 @@ import egovframework.rte.tex.mbr.service.MemberVO;
 import io.github.sbeholder32167.oidctemplate.client.adapter.ClientAuthConvertAdapter;
 import io.github.sbeholder32167.oidctemplate.client.OIDCTokenTransferObject;
 import io.github.sbeholder32167.oidctemplate.client.exception.TokenConvertException;
-import io.github.sbeholder32167.oidctemplate.util.OIDCUtil;
+import io.github.sbeholder32167.oidctemplate.core.util.OIDCUtil;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -38,8 +38,11 @@ import java.util.*;
  * <p>OIDC Token의 내용으로 Legacy Session을 생성한다.<br>
  * 생성하는 Legacy Session은 Legacy Client에서 사용되는 객체를 그대로 구현한다.<br>
  * Google Provider Example Class.</p>
+ *
+ * 2026-12-26 v1.0.1 fixed import errors.
+ *
  * @author sbeholder6684
- * @version 1.0.0
+ * @version 1.0.1
  * @since 2026-08-24
  */
 //-- XML Bean 등록.
